@@ -1,4 +1,6 @@
-# HubSpot Chatbot Eval Testing Framework
+# Chatbot Eval Testing Framework
+
+Note : Used Hubspot chatbot - public facing chatbot - thanks
 
 TypeScript + Playwright eval testing framework that measures chatbot quality with automated, structured, CI-enforced tests.
 
