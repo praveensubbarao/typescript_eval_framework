@@ -1,0 +1,27 @@
+{
+  "name": "hubspot-chatbot-eval-framework",
+  "version": "0.1.0",
+  "description": "TypeScript + Playwright eval testing framework for HubSpot chatbot with Ollama grader",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "eval": "npx playwright test",
+    "eval:headed": "npx playwright test --headed",
+    "eval:debug": "PWDEBUG=1 npx playwright test",
+    "report": "npx playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "install:browsers": "npx playwright install chromium",
+    "report:eval": "open playwright-report/eval-report.html"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ollama": "^0.5.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.2"
+  }
+}

@@ -1,0 +1,49 @@
+
+prompt: I am an hubspot novice, what is the service offering in mobile 
+
+prompt Response 1
+Here’s a simple overview of HubSpot’s Service tools on mobile devices:
+
+📱 HubSpot Mobile App (iOS & Android)
+The mobile app works with Service Hub and is available on all plans.
+
+✅ What You Can Do for Customer Service on Mobile
+View and update support tickets
+Reply to customer messages in the Conversations inbox
+Access contact and company records
+Manage tasks and reminders
+Make and log calls
+Get push notifications when new tickets or messages come in
+This helps you stay responsive even when you’re away from your desk.
+
+HubSpot offers powerful mobile access so you can manage your business on the go.
+
+prompt Response 2
+Mobile Service Offering
+
+📱 HubSpot Mobile App (iOS & Android)
+
+Manage contacts, companies, and deals
+Send emails and track activity
+Get real-time notifications
+Manage tasks and meetings
+🎧 Service Tools on Mobile
+
+View and respond to support tickets
+Access conversations
+Update ticket status and notes
+🤖 AI-powered insights and CRM updates in real time
+
+prompt Response 3
+📱 HubSpot Mobile App (iOS & Android)
+The HubSpot mobile app is available on all plans and lets you manage core CRM and Service features from your phone.
+
+✅ What you can do for Service:
+View and edit contacts, companies, deals, and tickets
+Access and reply in the Conversations inbox
+Make and log calls
+Manage emails
+Stay updated on customer activity
+It works with all HubSpot products and plans, so even beginners can get started right away.
+
+If you're new, this is a great way to stay responsive to customers without being at your desk.
